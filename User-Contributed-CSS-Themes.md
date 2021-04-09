@@ -61,7 +61,7 @@
 }
 ```
 
-### Grayscale (Dark) -- default dark theme
+### Grayscale (Dark) -- default dark theme [by @gripped]
 
 ```css
 :root {
@@ -82,7 +82,7 @@
 }
 ```
 
-### Doppelgänger
+### Doppelgänger [by @benbusby]
 ```css
 :root {
     /* LIGHT THEME COLORS */
@@ -139,7 +139,7 @@
 }
 ```
 
-### Nord
+### Nord [by @apmechev]
 ```css
 :root {
     /* LIGHT THEME COLORS */
@@ -168,7 +168,7 @@
 }
 ```
 
-### Solarized
+### Solarized [by @apmechev]
 ```css
 :root {
     /* LIGHT THEME COLORS */
