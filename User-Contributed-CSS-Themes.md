@@ -99,12 +99,12 @@
 
     /* DARK THEME COLORS */
     --whoogle-dark-logo: #685e79;
-    --whoogle-dark-page-bg: #212131;
+    --whoogle-dark-page-bg: #101020;
     --whoogle-dark-element-bg: #4285f4;
     --whoogle-dark-text: #ffffff;
     --whoogle-dark-contrast-text: #ffffff;
     --whoogle-dark-secondary-text: #bbbbbb;
-    --whoogle-dark-result-bg: #121222;
+    --whoogle-dark-result-bg: #212131;
     --whoogle-dark-result-title: #64a7f6;
     --whoogle-dark-result-url: #34a853;
     --whoogle-dark-result-visited: #bbbbff;
