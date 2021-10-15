@@ -52,7 +52,7 @@
     --whoogle-dark-page-bg: #222222;
     --whoogle-dark-element-bg: #685e79;
     --whoogle-dark-text: #ffffff;
-    --whoogle-dark-contrast-text: #000000;
+    --whoogle-dark-contrast-text: #ffffff;
     --whoogle-dark-secondary-text: #bbbbbb;
     --whoogle-dark-result-bg: #000000;
     --whoogle-dark-result-title: #1967d2;
