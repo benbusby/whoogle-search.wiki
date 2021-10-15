@@ -1,4 +1,4 @@
-*If you have an idea for a theme, open a new issue with the theme in the issue description, and I'll add it to the wiki -- see the template for contributing!*
+*If you have an idea for a theme, open a new issue with the theme in the issue description, and I'll add it to the wiki -- [see the template](https://github.com/benbusby/whoogle-search/wiki/Theme-Template) for contributing!*
 
 ## Themes
 
