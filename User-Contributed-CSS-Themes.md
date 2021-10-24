@@ -31,7 +31,7 @@
 }
 ```
 
-### Grayscale (Dark) -- default dark theme [by @gripped]
+### Grayscale (Dark Only) [by @gripped]
 
 ```css
 :root {
@@ -167,7 +167,7 @@
 }
 ```
 
-### Dark Jade [by @lenicyl]
+### Dark Jade (Dark Only) [by @lenicyl]
 ```css
 :root {
 /* LIGHT THEME COLORS 
