@@ -167,7 +167,7 @@
 }
 ```
 
-### Dark Jade (Dark Only) [by @lenicyl]
+### Dark Jade (Dark Only) [by @lenicyl] -- [screenshots](https://github.com/benbusby/whoogle-search/issues/479)
 ```css
 :root {
 /* LIGHT THEME COLORS 
@@ -197,7 +197,7 @@
 }
 ```
 
-### Chroma (Dark Only) [by @ironboy1]
+### Chroma (Dark Only) [by @ironboy1] -- [screenshots](https://github.com/benbusby/whoogle-search/issues/516)
 ```css
 :root {
     /* LIGHT THEME COLORS */
