@@ -197,7 +197,7 @@
 }
 ```
 
-### Dark Jade (Dark Only) [by @ironboy1]
+### Chroma (Dark Only) [by @ironboy1]
 ```css
 :root {
     /* LIGHT THEME COLORS */
