@@ -442,7 +442,7 @@
 }
 ```
 
-### Google Dark (by @treyg)
+### Google Dark (by @treyg -- [screenshots](https://github.com/benbusby/whoogle-search/issues/1041))
 
 ```css
 :root {
