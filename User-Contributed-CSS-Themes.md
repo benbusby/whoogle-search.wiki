@@ -510,3 +510,5 @@ a:link h3 div {
   flex-direction: column;
 }
 ```
+
+### ChatGPT Theme (by @bbf6 -- [screenshots](https://github.com/benbusby/whoogle-search/issues/1148))
