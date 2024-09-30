@@ -513,7 +513,7 @@ a:link h3 div {
 
 ### ChatGPT Theme (by @bbf6 -- [screenshots](https://github.com/benbusby/whoogle-search/issues/1148))
 
-```
+```css
 :root {
     /* LIGHT THEME COLORS */
     --whoogle-logo: #10a37f;
